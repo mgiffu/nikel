@@ -1,17 +1,16 @@
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+<p align="center">
+    <img src="./public/assets/images/nikel-logo.png" alt="Logo Nikel" width="400px">
+</p>
 
-<h1 align="center" style="font-weight: bold;">Nikel</h1>
-
-![HTML5][HTML5__BADGE]
-![CSS3][CSS3__BADGE]
-![JavaScript][JAVASCRIPT__BADGE]
-![Bootstrap][BOOTSTRAP__BADGE]
+<p align="center">
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+</p>
 
 <details open="open">
-<summary>Table of Contents</summary>
+<summary>Índice</summary>
  
 - [📌 Sobre](#started)
 - [🔑 Acesso e Instruções de Uso](#instructions)
@@ -20,10 +19,6 @@
 - [🎓 Sobre o Projeto](#aboutProject)
   
 </details>
-
-<p align="center">
-    <img src="../.github/example.png" alt="Image Example" width="400px">
-</p>
 
 <h2 id="started">📌 Sobre</h2>
 
@@ -38,11 +33,9 @@ Dashboard (Home):
 - Acompanhe o saldo atual de forma clara.
 - Visualize rapidamente os seus 5 últimos lançamentos de entrada e os 5 últimos lançamentos de saída.
 
-Página de Transações (Transactions):
+Página de Lançamentos (Transactions):
 
 - Tenha acesso a um histórico detalhado de todos os seus lançamentos, possibilitando uma análise completa dos seus ganhos e gastos ao longo do tempo.
-
-[![project][PROJECT__BADGE]][PROJECT__URL]
 
 <h2 id="instructions">🔑 Acesso e Instruções de Uso</h2>
 
@@ -101,7 +94,7 @@ Sua contribuição é muito bem-vinda para melhorar o projeto Nikel! Siga os pas
 
 1. Faça um Fork do repositório
 2. Clone seu Fork localmente: `git clone https://github.com/mgiffu/nikel.git`
-3. Crie uma nova branck para a sua funcionalidade ou correção: `git checkout -b feature/NAME`
+3. Crie uma nova branch para a sua funcionalidade ou correção: `git checkout -b feature/NAME`
 4. Faça as modificações no código e commit suas alterações, seguindo um padrão claro.
 5. Abra um Pull Request e explique detalhamamente a melhoria, correção ou nova funcionalidade que implementou; se houver modificações visuais, anexe capturas de tela; aguarde a revisão do código.
 
